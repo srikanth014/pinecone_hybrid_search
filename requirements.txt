@@ -1,0 +1,8 @@
+langchain
+langchain-community
+langchain-openai
+langchain-pinecone
+pinecone
+pinecone-text
+python-dotenv
+jupyter
